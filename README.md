@@ -1,126 +1,70 @@
-<h1 align="center">Hi there, I'm Karna Bindhu 👋</h1>
+\<h1 align="center">Hi, I'm Karna Bindhu 👋\</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;AI+%2F+ML+Enthusiast;Building+things+that+actually+ship;Always+learning+something+new" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/Karna Bindhu-b64b0631b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="karnabindhu2006@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://x.com/@KarnaBindhu"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-</p>
+\<p align="center">   \<strong>B.Tech CSE Student | Aspiring AI/ML Engineer\</strong>\<br>   Building practical Machine Learning and Generative AI applications. \</p>
 
 ---
 
-### 🚀 About Me
+### 👩‍💻 About Me
 
-- 🔭 I'm currently working on **full stack web apps** with a growing focus on **AI/ML integration**
-- 🌱 Currently exploring **LLMs, RAG pipelines, and model fine-tuning**
-- 💬 Ask me about **React, Node.js, Python, or ML pipelines**
-- 📫 Reach me at **karnabindhu2006@gmail.com**
+- 🎓 B.Tech Computer Science student at RGUKT-AP (2028)
+- 📊 CGPA: **9.00**
+- 🤖 Interested in Artificial Intelligence, Machine Learning and Generative AI
+- 🌱 Learning by building and deploying real-world projects
+- 💻 Practicing problem-solving with Java and SQL
 
----
+### 🛠️ Technical Skills
 
-### 🛠️ Tech Stack
+- **Programming:** Python, Java, SQL
+- **Data Science:** Pandas, NumPy
+- **Machine Learning:** scikit-learn
+- **Generative AI:** Google Gemini API, Prompt Engineering
+- **App Development:** Streamlit, HTML, CSS, JavaScript
+- **Database:** SQLite
+- **Tools:** Git, GitHub
 
-**Frontend**
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
-</p>
+### 🚀 Featured Projects
 
-**Backend**
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-</p>
+**1. Hyderabad House Price Prediction Pro**
 
-**AI / ML**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square"/>
-</p>
+An end-to-end machine learning application that predicts Hyderabad property prices.
 
-**Tools & Platforms**
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
-</p>
+- Built using Python, Pandas, scikit-learn and Streamlit.
+- Trained an Extra Trees Regressor model.
+- Evaluated using MAE, RMSE and R².
+- Includes data preprocessing, model training and deployment.
 
----
+🔗 [GitHub Repository](https://github.com/KarnaBindhu/house-price-prediction-pro)
 
-### 📊 GitHub Stats
+🌐 [Live Demo](https://house-price-prediction-pro-pprsmgeypor4mkfqievrlo.streamlit.app/)
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=anjalipatturu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjalipatturu&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+**2. Gemini AI Chatbot**
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=anjalipatturu&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
+A conversational AI chatbot powered by the Google Gemini API.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anjalipatturu&theme=tokyonight&hide_border=true" alt="Activity Graph"/>
-</p>
+- Built using Python and Streamlit.
+- Supports PDF and image uploads.
+- Includes voice input and read-aloud functionality.
+- Provides chat history, search, feedback and conversation sharing.
+- Uses SQLite for conversation storage.
 
----
+🔗 [GitHub Repository](https://github.com/KarnaBindhu/my-ai-chatbot)
 
-### 📌 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/anjalipatturu/CivilityAI.git">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=anjalipatturu&repo=CivilityAI&theme=tokyonight&hide_border=true"/>
-  </a>
-  <a href="https://github.com/anjalipatturu/Expense_Tracker.git">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=anjalipatturu&repo=Expense_Tracker&theme=tokyonight&hide_border=true"/>
-  </a>
-   <a href="https://github.com/anjalipatturu/taskflow-flask-docker-demo.git">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=anjalipatturu&repo=taskflow-flask-docker-demo&theme=tokyonight&hide_border=true"/>
-  </a>
-</p>
-
----
+🌐 [Live Demo](https://my-ai-ch-nwrdbqzti9myouvxrmqj3g.streamlit.app/)
 
 ### 🏆 Achievements
 
-- 🎓 Solved 150+ LeetCode Problems
-- 📈 Consistent coding practice
-- 🌟 Built and deployed multiple AI & full-stack projects
+- Completed NPTEL – Advanced Distributed Systems.
+- Solved 100+ problems on LeetCode.
+- Maintained a 9.00 CGPA in B.Tech.
+
+### 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=KarnaBindhu&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=KarnaBindhu\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KarnaBindhu&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=KarnaBindhu\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=KarnaBindhu&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=KarnaBindhu\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Karna Bindhu&style=flat-square&color=00D9FF" alt="Profile Views"/>
-</p>
-
-<p align="center"><i>⭐ Feel free to explore my repos and connect — always open to collaborating on cool projects!</i></p>
-
----
-
-<h3 align="center">📬 Contact Me</h3>
-
-<p align="center">
-  <a href="karnabindhu2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://x.com/@KarnaBindhu">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/Karna Bindhu-b64b0631b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
-
-
-
+\<p align="center">
+&#x20; \<i>Always learning, building and improving. Thanks for visiting my profile!\</i>
+\</p>
