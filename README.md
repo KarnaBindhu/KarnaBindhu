@@ -1,6 +1,6 @@
-\<h1 align="center">Hi, I'm Karna Bindhu 👋\</h1>
+<h1 align="center">Hi, I'm Karna Bindhu 👋</h1>
 
-\<p align="center">   \<strong>B.Tech CSE Student | Aspiring AI/ML Engineer\</strong>\<br>   Building practical Machine Learning and Generative AI applications. \</p>
+<p align="center">   <strong>B.Tech CSE Student | Aspiring AI/ML Engineer</strong><br>   Building practical Machine Learning and Generative AI applications. </p>
 
 ---
 
@@ -59,12 +59,12 @@ A conversational AI chatbot powered by the Google Gemini API.
 
 ### 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=KarnaBindhu&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=KarnaBindhu\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KarnaBindhu&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=KarnaBindhu\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">   <img height="165" src="[https://github-readme-stats.vercel.app/api?username=KarnaBindhu&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=KarnaBindhu\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   <img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KarnaBindhu&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=KarnaBindhu\&layout=compact\&theme=tokyonight\&hide_border=true)" /> </p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=KarnaBindhu&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=KarnaBindhu\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">   <img src="[https://github-readme-streak-stats.herokuapp.com/?user=KarnaBindhu&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=KarnaBindhu\&theme=tokyonight\&hide_border=true)" /> </p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Always learning, building and improving. Thanks for visiting my profile!\</i>
-\</p>
+<p align="center">
+&#x20; <i>Always learning, building and improving. Thanks for visiting my profile!</i>
+</p>
